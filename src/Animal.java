@@ -11,6 +11,7 @@ public class Animal {
         this.weight = weight;
         this.height = height;
         this.gender = gender;
+        boolean isAlive = true;
     }
       void showAnimalAttributes() {
           System.out.println("Animal: " + name + " ,age: " + age + " ,weight: " + weight +

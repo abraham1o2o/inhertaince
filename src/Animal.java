@@ -13,8 +13,8 @@ public class Animal {
         this.gender = gender;
     }
       void showAnimalAttributes() {
-          System.out.println("Animal: " + name + " age: " + age + " weight: " + weight + " height: " +
-                  height + " gender: " + gender);
+          System.out.println("Animal: " + name + " ,age: " + age + " ,weight: " + weight + " ,height: " +
+                  height + " ,gender: " + gender);
       }
 
 }

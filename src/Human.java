@@ -8,9 +8,11 @@ public class Human extends Mammal{
         this.Nationality = Nationality;
         this.occupation = occupation;
     }
+
+    @Override
     void showAnimalAttributes() {
-        System.out.println("Animal: " + name + " age: " + age + " weight: " + weight + " height: " +
-                height + " gender: " + gender + " Diet: " + dietType + " Lives in: " + placeOfReside +
-                " is From: " + Nationality + " Works in: " + occupation);
+        super.showAnimalAttributes();
+        System.out.print(" ,Diet: " + dietType + " ,Lives in: " + placeOfReside +
+                " ,is From: " + Nationality + " ,Works in: " + occupation);
     }
 }

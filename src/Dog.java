@@ -5,4 +5,10 @@ public class Dog extends Mammal{
         super(name, age, weight, height, gender, dietType, placeOfReside);
         this.breed = breed;
     }
+
+    @Override
+    void showAnimalAttributes() {
+        super.showAnimalAttributes();
+        System.out.print(" ,Breed: " + breed);
+    }
 }

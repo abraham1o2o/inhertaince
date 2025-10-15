@@ -12,5 +12,9 @@ public class Animal {
         this.height = height;
         this.gender = gender;
     }
+      void showAnimalAttributes() {
+          System.out.println("Animal: " + name + " age: " + age + " weight: " + weight + " height: " +
+                  height + " gender: " + gender);
+      }
 
 }

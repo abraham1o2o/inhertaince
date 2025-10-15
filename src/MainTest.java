@@ -3,8 +3,8 @@ public class MainTest {
         new Human(
        "Joe", 31,
        "70Kg","180Cm",
-        "Male","omnivorous",
-        "Africa", "Kenya",
-         "Teacher");
+       "Male","omnivorous",
+      "Africa", "Kenya",
+       "Teacher");
     }
 }

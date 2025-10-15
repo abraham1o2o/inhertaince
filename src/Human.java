@@ -1,10 +1,10 @@
 public class Human extends Mammal{
-    String race;
+    String Nationality;
     String occupation;
 
-    public Human(String name, int age, int weight, int height, String gender, String dietType, String placeOfReside, String race, String occupation) {
+    public Human(String name, int age, String weight, String height, String gender, String dietType, String placeOfReside, String Nationality, String occupation) {
         super(name, age, weight, height, gender, dietType, placeOfReside);
-        this.race = race;
+        this.Nationality = Nationality;
         this.occupation = occupation;
     }
 }

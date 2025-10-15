@@ -4,6 +4,7 @@ public class Animal {
     String weight;
     String height;
     String gender;
+    private boolean isAlive;
 
     public Animal(String name, int age, String weight, String height, String gender) {
         this.name = name;

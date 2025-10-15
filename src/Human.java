@@ -13,6 +13,6 @@ public class Human extends Mammal{
     void showAnimalAttributes() {
         super.showAnimalAttributes();
         System.out.print(" ,Diet: " + dietType + " ,Lives in: " + placeOfReside +
-                " ,is From: " + Nationality + " ,Works in: " + occupation);
+           " ,Place of origin: " + Nationality + " ,Works in: " + occupation);
     }
 }

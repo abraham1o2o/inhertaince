@@ -1,12 +1,17 @@
 public class Main {
     public static void main(String[] args) {
-        Human test =  new Human(
+        Human human1 =  new Human(
                 "Joe", 31,
                 "70Kg","180Cm",
                 "Male","omnivorous",
                 "Africa", "Kenya",
                 "Teacher");
-        test.showAnimalAttributes();
+        human1.showAnimalAttributes();
+
+        Dog dog1 = new Dog("simon", 10,"30KG",
+         "30cm", "Male", "herbivore","Africa", "Wild dog");
+
+        dog1.showAnimalAttributes();
     }
     }
 
